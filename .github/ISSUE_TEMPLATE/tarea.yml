@@ -1,0 +1,11 @@
+name: Tarea
+description: Mejora o tarea del motor
+labels: [tarea]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: Qué debe hacer y cómo se prueba que quedó bien.
+    validations:
+      required: true

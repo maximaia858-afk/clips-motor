@@ -1,0 +1,16 @@
+name: Bug
+description: Algo del motor falló
+labels: [bug]
+body:
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: Qué pasó
+      description: Comando exacto, salida completa y qué esperabas.
+    validations:
+      required: true
+  - type: input
+    id: video
+    attributes:
+      label: Video
+      description: Duración, resolución y si es propio (nunca subas el video si es pesado o privado).
