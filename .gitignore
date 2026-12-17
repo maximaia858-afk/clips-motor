@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.pyc
+# Nunca videos pesados ni salidas en Git
+*.mp4
+*.mov
+*.mkv
+*.wav
+salida/
+largos/
+# Nunca secretos
+.env
+*.key
+*.pem
+*token*
+*secret*
+
+.ruff_cache/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
