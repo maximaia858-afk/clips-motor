@@ -1,0 +1,31 @@
+[project]
+name = "clips-motor"
+version = "0.2.0"
+description = "Motor propio y gratis de clips cortos verticales con subtítulos palabra por palabra, solo para videos propios"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+transcripcion = ["faster-whisper"]
+
+[project.scripts]
+clips-motor = "clips_motor.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+# Errores reales e imports; el estilo fino lo cuidan las pruebas y revisión.
+select = ["E", "F", "I"]
+
+[tool.ruff.lint.per-file-ignores]
+# La cabecera ASS es un formato externo con líneas largas obligatorias.
+"src/clips_motor/subtitles.py" = ["E501"]
